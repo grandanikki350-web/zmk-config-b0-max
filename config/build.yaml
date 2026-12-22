@@ -1,0 +1,3 @@
+include:
+  - board: <board_name_from_step_1>
+    shield: <shield_name_from_step_1>
